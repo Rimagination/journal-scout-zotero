@@ -11,6 +11,8 @@
 
 <p align="center">在 Zotero 文献列表与右侧面板中查看、归档和筛选期刊指标及 CCF 会议等级。</p>
 
+<p align="center">View and filter journal impact factors, JCR quartiles and CCF conference rankings in Zotero. <a href="#english">English setup</a></p>
+
 ![Journal Scout 在 Zotero 文献列表显示期刊指标，右侧面板可选择显示指标与显示位置](./assets/zotero-overview.webp)
 
 <p align="center">
@@ -99,3 +101,11 @@ Zotero 原生「标签」条件也保留兼容用途，例如「标签 → 包�
 | [Journal Scout 官网](https://journal.scansci.com/) | 在线查询与产品信息 |
 | [原生更新清单](https://journal.scansci.com/updates/zotero.json) | Zotero 插件版本更新入口 |
 | [数据版本信号](https://journal.scansci.com/data/zotero-data-release.json) | 网站发布的指标数据版本信息 |
+
+## English
+
+Download the `.xpi` from the [latest release](https://github.com/Rimagination/journal-scout-zotero/releases/latest). In Zotero, open the plugin manager from **Tools**, choose **Install Plugin From File** and select the downloaded file.
+
+Select a journal article and open the Journal Scout panel to check its journal metrics. You can also show metrics in the item list or filter by impact factor in Advanced Search. A journal ranking alone cannot tell you whether a particular paper supports a claim.
+
+The plugin manifest lists Zotero 7–10. The version tested in this guide is 10.0.8.
