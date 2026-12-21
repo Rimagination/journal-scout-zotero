@@ -3,6 +3,8 @@
   <h1>Journal Scout for Zotero</h1>
 </div>
 
+<div align="center">
+
 **简体中文** · [English](./README.en.md)
 
 <div align="center">
@@ -17,6 +19,8 @@
 **在 Zotero 中查看和筛选期刊影响因子、JCR 分区、中科院分区与 CCF 会议等级。** 插件会将核实的指标随条目归档，之后优先读取本地记录与期刊缓存。
 
 [开始使用](#开始使用) · [筛选案例](#使用案例) · [使用边界](#使用边界) · [进阶参考](#进阶参考)
+
+</div>
 
 <a id="这是什么"></a>
 

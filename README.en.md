@@ -3,6 +3,8 @@
   <h1>Journal Scout for Zotero</h1>
 </div>
 
+<div align="center">
+
 [简体中文](./README.md) · **English**
 
 <div align="center">
@@ -17,6 +19,8 @@
 **View and filter journal impact factors, JCR quartiles, Chinese Academy of Sciences rankings and CCF conference tiers in Zotero.** Journal Scout archives verified metrics with each item and reuses local records and the journal cache.
 
 [Quick start](#quick-start) · [Examples](#examples) · [Limits](#limits) · [Updates and resources](#updates-and-resources)
+
+</div>
 
 ![The Journal Scout column in Zotero and the panel for selecting metrics and display locations](./assets/zotero-overview.webp)
 
