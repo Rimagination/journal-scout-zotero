@@ -1,6 +1,11 @@
 <div align="center">
   <img src="./assets/journal-scout-logo.webp" alt="Journal Scout logo" width="96" height="96">
   <h1>Journal Scout for Zotero</h1>
+</div>
+
+**简体中文** · [English](./README.en.md)
+
+<div align="center">
   <p>
     <a href="https://github.com/Rimagination/journal-scout-zotero/releases/latest"><img src="https://img.shields.io/badge/version-0.1.3.1-167D86?style=flat-square" alt="当前版本 v0.1.3.1"></a>
     <a href="https://zotero-chinese.com/plugins/#search=Journal+scout"><img src="https://zotero-chinese.com/badges/listed.svg" alt="Zotero 中文社区 · 已收录" height="20"></a>
@@ -9,42 +14,19 @@
   </p>
 </div>
 
-<p align="center">在 Zotero 文献列表与右侧面板中查看、归档和筛选期刊指标及 CCF 会议等级。</p>
+**在 Zotero 中查看和筛选期刊影响因子、JCR 分区、中科院分区与 CCF 会议等级。** 插件会将核实的指标随条目归档，之后优先读取本地记录与期刊缓存。
 
-<p align="center">View and filter journal impact factors, JCR quartiles and CCF conference rankings in Zotero. <a href="#english">English setup</a></p>
+[开始使用](#开始使用) · [筛选案例](#使用案例) · [使用边界](#使用边界) · [进阶参考](#进阶参考)
+
+<a id="这是什么"></a>
 
 ![Journal Scout 在 Zotero 文献列表显示期刊指标，右侧面板可选择显示指标与显示位置](./assets/zotero-overview.webp)
-
-<p align="center">
-  <a href="#这是什么">这是什么</a> ·
-  <a href="#能做什么">能做什么</a> ·
-  <a href="#开始使用">开始使用</a> ·
-  <a href="#你会得到什么">你会得到什么</a> ·
-  <a href="#使用边界">使用边界</a> ·
-  <a href="#进阶参考">进阶参考</a>
-</p>
-
-## 这是什么
-
-Journal Scout for Zotero 是 ScanSci 发布的 Zotero 插件，适合希望在自己的文献库中查看期刊分区、比较影响因子和筛选会议等级的研究者。
-
-查到的指标会归档到条目中，后续优先读取本地记录和期刊缓存。网站发布数据版本后，插件优先更新当前查看的文献，让查询结果随文献积累。
-
-## 能做什么
-
-| 你想做的事 | 插件提供的方式 |
-| --- | --- |
-| 浏览文献时查看期刊与会议等级 | 在 Journal Scout 列和右侧面板显示影响因子、五年影响因子 IF5、JCR 分区、中科院分区、Top、CCF、中文核心等指标 |
-| 按指标筛选文献 | 在高级搜索中选择独立的 Journal Scout 指标；IF 与 IF5 分别按数值比较，条件可组合并保存 |
-| 保存已经查到的指标 | 自动归档到条目并复用本地缓存；Extra 中的指标归档默认收起，个人备注保持可见 |
-| 只展示自己关心的信息 | 逐项选择显示指标，切换「列表列与侧边栏」或「仅侧边栏」，调整配色、字号、圆角和间距 |
-| 补全已有文库 | 在设置中按需补全文库期刊指标，查看进度或取消，保留已完成的归档 |
-| 显示学校自定义等级 | 在「显示设置」或「设置 → Journal Scout → 高校与自定义目录」导入标准 Excel，核验后加入标签列表并在本机匹配 |
-| 获取后续更新 | 插件版本通过 Zotero 原生更新机制分发，指标数据通过网站的数据版本信号更新 |
 
 ## 开始使用
 
 当前版本为 **v0.1.3.1**。安装清单声明支持 **Zotero 7–10**；已在 **10.0.8** 实测，7–9 尚未逐版测试。Zotero 6 不支持。
+
+> 插件会将已确认的指标写入条目 Extra 和标签，可能随 Zotero 同步或出现在导出文件中。首次试用建议选择一篇已有刊名和 ISSN 的论文。
 
 1. 从[发行页](https://github.com/Rimagination/journal-scout-zotero/releases/latest)或[官网安装页](https://journal.scansci.com/extension-install.html#zotero-install)下载 `.xpi` 安装包。
 
@@ -58,17 +40,9 @@ Journal Scout for Zotero 是 ScanSci 发布的 Zotero 插件，适合希望在�
 
 4. 安装后选中一篇文献，在 Journal Scout 列或右侧面板查看指标。Windows 下可在「编辑 → 设置 → Journal Scout」中调整显示选项。
 
-v0.1.3.1 默认收起 Extra 中的内部归档，个人备注保持可见；修复完整刊名别名及已核验的收录漏标，旧缓存随当前查看文献重新核对。保留标准 Excel 自定义目录、学科分区显示、数值筛选和同步归档。v0.1.0–v0.1.3 用户可通过插件管理器「检查更新」升级。IF5 官方「<0.1」保持为范围值，不按精确 0.1 比较。
+<a id="能做什么"></a>
 
-后续更新遵循 Zotero 插件管理器中的自动更新设置。需要立即检查插件新版本时，点击齿轮菜单「检查更新 / Check for Updates」。
-
-## 你会得到什么
-
-### 随条目保存的指标
-
-已确认的指标存入条目 Extra，插件同时维护用于兼容原生筛选的标签，保留已有 Extra 正文和用户标签。这些条目修改可以随 Zotero 同步，并可能包含在部分导出文件中。
-
-若要补全整个文库，打开「设置 → Journal Scout → 补全文库期刊指标」。操作覆盖当前文库及其收藏夹，可查看进度并取消；已完成的归档会保留。日常浏览会优先处理当前文献，无需反复刷新。
+## 使用案例
 
 ### 按数值和分级筛选
 
@@ -80,9 +54,23 @@ Zotero 原生「标签」条件也保留兼容用途，例如「标签 → 包�
 
 ![Zotero 原生标签筛选示例：标签包含北大核心，文献列表同时显示 Journal Scout 指标列](https://journal.scansci.com/assets/install-guide/zotero-tag-filter.webp)
 
+### 导入学校的自定义等级
+
+在「显示设置」或「设置 → Journal Scout → 高校与自定义目录」中导入标准 Excel。核验匹配结果后将等级加入标签列表，在本机匹配。可从[高校与自定义目录](https://journal.scansci.com/catalogs.html)查找可用表格。
+
 ### 按习惯调整的显示方式
 
 在显示设置中勾选需要展示的指标，选择「列表列与侧边栏」或「仅侧边栏」，并调整标签配色、字号、圆角和间距。显示设置保存在本机，隐藏某项指标不会删除已经归档的数据。
+
+## 你会得到什么
+
+Journal Scout 列和右侧面板可显示影响因子、五年影响因子 IF5、JCR 分区、中科院分区、Top、CCF 和中文核心等指标。官方 IF5 的「<0.1」保留为范围值，不能视为精确的 0.1。
+
+### 随条目保存的指标
+
+已确认的指标存入条目 Extra，插件同时维护用于兼容原生筛选的标签，保留已有 Extra 正文和用户标签。这些条目修改可以随 Zotero 同步，并可能包含在部分导出文件中。
+
+若要补全整个文库，打开「设置 → Journal Scout → 补全文库期刊指标」。操作覆盖当前文库及其收藏夹，可查看进度并取消；已完成的归档会保留。日常浏览会优先处理当前文献，无需反复刷新。
 
 ## 使用边界
 
@@ -91,7 +79,17 @@ Zotero 原生「标签」条件也保留兼容用途，例如「标签 → 包�
 - **条目修改**：自动归档会修改 Extra 和插件管理的原生标签，可能随 Zotero 同步及出现在部分导出文件中；只读或正在编辑的条目会跳过。
 - **兼容范围**：安装清单的支持范围与逐版实测范围见「开始使用」。本仓库用于发布安装包与使用说明。
 
+判断一篇论文能否支持某个论断时，请核对研究设计与结果。期刊分区只能提供刊物层面的信息。
+
 ## 进阶参考
+
+### 插件与数据更新
+
+v0.1.3.1 默认收起 Extra 中的内部归档，个人备注保持可见；修复完整刊名别名及已核验的收录漏标，旧缓存随当前查看文献重新核对。保留标准 Excel 自定义目录、学科分区显示、数值筛选和同步归档。v0.1.0–v0.1.3 用户可通过插件管理器「检查更新」升级。IF5 官方「<0.1」保持为范围值，不按精确 0.1 比较。
+
+后续更新遵循 Zotero 插件管理器中的自动更新设置。需要立即检查插件新版本时，点击齿轮菜单「检查更新 / Check for Updates」。
+
+网站发布新数据版本后，插件优先更新当前查看的文献，其他条目在后续查看时核对。
 
 | 入口 | 内容 |
 | --- | --- |
@@ -102,10 +100,6 @@ Zotero 原生「标签」条件也保留兼容用途，例如「标签 → 包�
 | [原生更新清单](https://journal.scansci.com/updates/zotero.json) | Zotero 插件版本更新入口 |
 | [数据版本信号](https://journal.scansci.com/data/zotero-data-release.json) | 网站发布的指标数据版本信息 |
 
-## English
+<a id="english"></a>
 
-Download the `.xpi` from the [latest release](https://github.com/Rimagination/journal-scout-zotero/releases/latest). In Zotero, open the plugin manager from **Tools**, choose **Install Plugin From File** and select the downloaded file.
-
-Select a journal article and open the Journal Scout panel to check its journal metrics. You can also show metrics in the item list or filter by impact factor in Advanced Search. A journal ranking alone cannot tell you whether a particular paper supports a claim.
-
-The plugin manifest lists Zotero 7–10. The version tested in this guide is 10.0.8.
+[Read in English →](./README.en.md)
