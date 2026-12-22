@@ -9,9 +9,9 @@
 
 <div align="center">
   <p>
-    <a href="https://github.com/Rimagination/journal-scout-zotero/releases/latest"><img src="https://img.shields.io/badge/version-0.1.3.1-167D86?style=flat-square" alt="当前版本 v0.1.3.1"></a>
+    <a href="https://github.com/Rimagination/journal-scout-zotero/releases/latest"><img src="https://img.shields.io/badge/version-0.1.6-167D86?style=flat-square" alt="当前版本 v0.1.6"></a>
     <a href="https://zotero-chinese.com/plugins/#search=Journal+scout"><img src="https://zotero-chinese.com/badges/listed.svg" alt="Zotero 中文社区 · 已收录" height="20"></a>
-    <a href="#开始使用"><img src="https://img.shields.io/badge/Zotero-7%E2%80%9310-CC2936?style=flat-square" alt="安装清单支持 Zotero 7–10，实测范围见安装说明"></a>
+    <a href="#开始使用"><img src="https://img.shields.io/badge/Zotero-7%E2%80%9311-CC2936?style=flat-square" alt="安装清单支持 Zotero 7–11，实测范围见安装说明"></a>
     <a href="https://journal.scansci.com/"><img src="https://img.shields.io/badge/ScanSci-Journal%20Scout-173A46?style=flat-square" alt="ScanSci Journal Scout 官网"></a>
   </p>
 </div>
@@ -28,7 +28,7 @@
 
 ## 开始使用
 
-当前版本为 **v0.1.3.1**。安装清单声明支持 **Zotero 7–10**；已在 **10.0.8** 实测，7–9 尚未逐版测试。Zotero 6 不支持。
+当前版本为 **v0.1.6**。安装清单支持 **Zotero 7–11**。已在 Windows 版 **11.0 和 10.0.11** 实测。7–9 尚未逐版测试，Zotero 6 不支持。
 
 > 插件会将已确认的指标写入条目 Extra 和标签，可能随 Zotero 同步或出现在导出文件中。首次试用建议选择一篇已有刊名和 ISSN 的论文。
 
@@ -64,7 +64,12 @@ Zotero 原生「标签」条件也保留兼容用途，例如「标签 → 包�
 
 ### 按习惯调整的显示方式
 
-在显示设置中勾选需要展示的指标，选择「列表列与侧边栏」或「仅侧边栏」，并调整标签配色、字号、圆角和间距。显示设置保存在本机，隐藏某项指标不会删除已经归档的数据。
+在显示设置中勾选需要展示的指标，选择「列表与侧边栏」或「仅侧边栏」，并调整标签配色、字号、圆角和间距。显示设置保存在本机，隐藏某项指标不会删除已经归档的数据。侧栏并排展示影响因子和五年影响因子，分别标注数据年份。在「标签样式」中可预览配色和字号。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sidebar-0.1.6-dark.png">
+  <img src="./assets/sidebar-0.1.6-light.png" alt="期刊指标与显示设置侧栏预览" width="660">
+</picture>
 
 ## 你会得到什么
 
@@ -89,7 +94,7 @@ Journal Scout 列和右侧面板可显示影响因子、五年影响因子 IF5�
 
 ### 插件与数据更新
 
-v0.1.3.1 默认收起 Extra 中的内部归档，个人备注保持可见；修复完整刊名别名及已核验的收录漏标，旧缓存随当前查看文献重新核对。保留标准 Excel 自定义目录、学科分区显示、数值筛选和同步归档。v0.1.0–v0.1.3 用户可通过插件管理器「检查更新」升级。IF5 官方「<0.1」保持为范围值，不按精确 0.1 比较。
+v0.1.6 适配 Zotero 11 的多窗口和多文库标签页。每个标签页独立显示所选条目的指标，新窗口也能使用 Journal Scout 高级搜索。若 Zotero 11 已停用旧版，请直接从文件安装新版，无需先卸载。
 
 后续更新遵循 Zotero 插件管理器中的自动更新设置。需要立即检查插件新版本时，点击齿轮菜单「检查更新 / Check for Updates」。
 

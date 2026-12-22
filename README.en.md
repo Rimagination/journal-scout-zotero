@@ -9,9 +9,9 @@
 
 <div align="center">
   <p>
-    <a href="https://github.com/Rimagination/journal-scout-zotero/releases/latest"><img src="https://img.shields.io/badge/version-0.1.3.1-167D86?style=flat-square" alt="Version v0.1.3.1"></a>
+    <a href="https://github.com/Rimagination/journal-scout-zotero/releases/latest"><img src="https://img.shields.io/badge/version-0.1.6-167D86?style=flat-square" alt="Version v0.1.6"></a>
     <a href="https://zotero-chinese.com/plugins/#search=Journal+scout"><img src="https://zotero-chinese.com/badges/listed.svg" alt="Listed by the Chinese Zotero community" height="20"></a>
-    <a href="#quick-start"><img src="https://img.shields.io/badge/Zotero-7%E2%80%9310-CC2936?style=flat-square" alt="Manifest covers Zotero 7–10. See Quick start for tested versions."></a>
+    <a href="#quick-start"><img src="https://img.shields.io/badge/Zotero-7%E2%80%9311-CC2936?style=flat-square" alt="Manifest covers Zotero 7–11. See Quick start for tested versions."></a>
     <a href="https://journal.scansci.com/"><img src="https://img.shields.io/badge/ScanSci-Journal%20Scout-173A46?style=flat-square" alt="Journal Scout website"></a>
   </p>
 </div>
@@ -26,7 +26,7 @@
 
 ## Quick start
 
-This guide covers **v0.1.3.1**. The manifest lists **Zotero 7–10**. Testing covered **10.0.8**. Versions 7–9 have not been individually tested. Zotero 6 is unsupported.
+Version **0.1.6** supports **Zotero 7–11**. We tested **11.0 and 10.0.11** on Windows. Versions 7–9 have not been individually tested. Zotero 6 is unsupported.
 
 > The plugin writes confirmed metrics to Extra and native tags. These changes can sync through Zotero and appear in some exports. Start with an article that has a journal name and ISSN.
 
@@ -60,7 +60,12 @@ Open the display settings or **Settings → Journal Scout → 高校与自定义
 
 ### Customize the display
 
-Choose which metrics appear, show both the list column and sidebar or just the sidebar, and adjust colors, font sizes, spacing and corner radius. Display settings stay local. Hiding a metric preserves its archived value.
+Choose which metrics appear, show both the list column and sidebar or just the sidebar, and adjust colors, font sizes, spacing and corner radius. Display settings stay local. Hiding a metric preserves its archived value. The sidebar shows IF and IF5 side by side with the year for each metric. Preview colors and font sizes in the label style settings.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sidebar-0.1.6-dark.png">
+  <img src="./assets/sidebar-0.1.6-light.png" alt="Preview of journal metrics and display settings in the sidebar" width="660">
+</picture>
 
 ## Outputs and item changes
 
@@ -79,9 +84,9 @@ To fill in a library, open **Settings → Journal Scout → 补全文库期刊�
 
 ## Updates and resources
 
-Version 0.1.3.1 collapses the internal Extra archive by default while keeping personal notes visible. It improves full-title alias matching, corrects verified missing labels and rechecks old cached records as you view items. Excel catalogs, subject-specific quartiles, numeric filters and syncable archives remain available.
+Version 0.1.6 supports multiple Zotero 11 windows and library tabs. Each tab shows metrics for its own selection. Journal Scout filters are available in Advanced Search in new windows. If Zotero 11 disabled an older version, install the new XPI directly without uninstalling the old one.
 
-Users of v0.1.0–v0.1.3 can use **Check for Updates** in the plugin manager gear menu. Plugin releases follow Zotero's update settings. Data revisions come from the website. The current item updates first and other items are checked when displayed.
+Use **Check for Updates** in the plugin manager gear menu to update now. Plugin releases follow Zotero’s update settings. Data revisions come from the website. The plugin checks the current item first and other items as you view them.
 
 | Resource | Purpose |
 | --- | --- |
